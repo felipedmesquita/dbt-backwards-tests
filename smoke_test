@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Ensure a fresh bundle each run
+rm -f Gemfile.lock
+bundle install
+
+# Drop may fail if DB doesn't exist; ignore error
+bin/rails db:drop || true
+bin/rails db:create
+
+printf "\nRunning smoke script\n\n"
+bin/rails runner _dbt_run.rb

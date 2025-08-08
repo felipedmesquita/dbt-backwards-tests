@@ -1,3 +1,11 @@
+GIT
+  remote: https://github.com/felipedmesquita/dbt.git
+  revision: 250d6488539dc786442aebe70c8e01a2a8cfaa5c
+  specs:
+    dbt (0.0.8)
+      dagwood (~> 1.0)
+      zeitwerk
+
 GEM
   remote: https://rubygems.org/
   specs:
@@ -97,6 +105,7 @@ GEM
     concurrent-ruby (1.3.5)
     connection_pool (2.5.3)
     crass (1.0.6)
+    dagwood (1.0.0)
     date (3.4.1)
     debug (1.11.0)
       irb (~> 1.10)
@@ -352,7 +361,6 @@ PLATFORMS
   aarch64-linux-musl
   arm-linux-gnu
   arm-linux-musl
-  x86_64-linux
   x86_64-linux-gnu
   x86_64-linux-musl
 
@@ -360,6 +368,7 @@ DEPENDENCIES
   bootsnap
   brakeman
   capybara
+  dbt!
   debug
   importmap-rails
   jbuilder
